@@ -1,0 +1,22 @@
+{
+  "frame_id": 0,
+  "timestamp": "2025-09-24T15:12:00.000Z",
+  "gps": {
+    "lat": 40.7475,
+    "lon": -73.9858,
+    "alt": 12.5,
+    "speed": 8.3
+  },
+  "imu": {
+    "acc_x": 0.02,
+    "acc_y": -0.03,
+    "gyro_z": 0.15
+  },
+  "camera": {
+    "path": "../camera_front/extracted_frames/000000.jpg"
+  },
+  "lidar": {
+    "path": "../lidar/processed/000000.pcd"
+  },
+  "events": []
+}

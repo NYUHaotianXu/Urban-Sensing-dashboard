@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <!-- 背景渐变 -->
+    <linearGradient id="surface-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+
+    <!-- 渐隐线条（上隐下实） -->
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="0" y1="16" x2="0" y2="48">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- 投影 -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- 背景矩形 -->
+  <rect x="4" y="4" width="56" height="56" rx="18" fill="url(#surface-bg)" filter="url(#shadow)"/>
+
+  <!-- 左右两条虚线竖线（下端实，上端隐） -->
+  <line x1="22" y1="16" x2="22" y2="48"
+        stroke="url(#fade)" stroke-width="3" stroke-linecap="round"
+        stroke-dasharray="4 4"/>
+  <line x1="42" y1="16" x2="42" y2="48"
+        stroke="url(#fade)" stroke-width="3" stroke-linecap="round"
+        stroke-dasharray="4 4"/>
+</svg>

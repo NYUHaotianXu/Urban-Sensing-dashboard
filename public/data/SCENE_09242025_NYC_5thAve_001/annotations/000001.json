@@ -1,0 +1,15 @@
+{
+  "timestamp": "2025-09-24T15:12:05Z",
+  "events": [
+    {
+      "id": "E001",
+      "type": "pothole",
+      "severity": 0.93
+    },
+    {
+      "id": "E002",
+      "type": "crack",
+      "severity": 0.48
+    }
+  ]
+}

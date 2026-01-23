@@ -1,0 +1,31 @@
+{
+  "scenes": [
+    {
+      "scene_id": "SCENE_09242025_NYC_5thAve_001",
+      "city": "New York",
+      "state": "NY",
+      "area": "Manhattan",
+      "start_time": "2025-09-24T15:12:00Z",
+      "end_time": "2025-09-24T15:13:00Z",
+      "operator": "DataTeam"
+    },
+    {
+      "scene_id": "SCENE_09242025_NYC_5thAve_002",
+      "city": "Jersey City",
+      "state": "NJ",
+      "area": "Jersey City",
+      "start_time": "2025-09-25T10:00:00Z",
+      "end_time": "2025-09-25T10:02:00Z",
+      "operator": "DataTeam"
+    },
+    {
+      "scene_id": "SCENE_09242025_NYC_5thAve_003",
+      "city": "Brooklyn",
+      "state": "NY",
+      "area": "Downtown Brooklyn",
+      "start_time": "2025-09-26T09:00:00Z",
+      "end_time": "2025-09-26T09:02:00Z",
+      "operator": "DataTeam"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.0",
+  "timestamp_format": "ISO8601 (UTC)",
+  "coordinate_system": "WGS84",
+  "frame_rate": {
+    "lidar": 10,
+    "camera": 10,
+    "imu": 100,
+    "gps": 1
+  },
+  "data_alignment": {
+    "base_sensor": "lidar",
+    "sync_method": "timestamp_interpolation"
+  },
+  "file_conventions": {
+    "frame_index_digits": 6,
+    "time_slice_duration_sec": 20,
+    "relative_paths": true
+  }
+}

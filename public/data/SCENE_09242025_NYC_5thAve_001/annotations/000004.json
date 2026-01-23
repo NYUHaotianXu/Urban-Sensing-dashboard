@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-24T15:12:15Z",
+  "events": [
+    {
+      "id": "E004",
+      "type": "sudden_braking",
+      "severity": 0.75
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-24T15:12:09Z",
+  "events": [
+    {
+      "id": "E003",
+      "type": "flood",
+      "severity": 0.66
+    }
+  ]
+}

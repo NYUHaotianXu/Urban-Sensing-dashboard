@@ -1,0 +1,310 @@
+{
+  "scene_id": "SCENE_09242025_BROOKLYN_Downtown_003",
+  "city": "New York",
+  "state": "NY",
+  "country": "USA",
+  "area": "Downtown Brooklyn",
+
+  "time_window": {
+    "start_time": "2025-11-07T10:05:00Z",
+    "end_time": "2025-11-07T10:06:00Z",
+    "duration_sec": 60.0
+  },
+
+  "geo_bounds": {
+    "lat_min": 40.686,
+    "lat_max": 40.695,
+    "lon_min": -73.992,
+    "lon_max": -73.979
+  },
+
+  "summary": {
+    "event_count": {
+      "pothole": 1,
+      "crack": 1,
+      "manhole": 1,
+      "road_bump": 1,
+      "sudden_braking": 1,
+      "gps_drift": 1
+    },
+    "event_total": 6,
+    "avg_severity": 0.61,
+    "max_severity": 0.88,
+    "avg_speed": 10.7,
+    "max_speed": 16.2,
+    "overall_condition": "Moderate",
+    "severity_score": 0.59
+  },
+
+  "heatmap": {
+    "kind": "points",
+    "metric": "severity",
+    "points": [
+      { "lat": 40.6878, "lon": -73.9898, "weight": 0.71 },
+      { "lat": 40.6893, "lon": -73.9879, "weight": 0.59 },
+      { "lat": 40.6911, "lon": -73.9855, "weight": 0.66 },
+      { "lat": 40.6929, "lon": -73.9831, "weight": 0.53 },
+      { "lat": 40.6942, "lon": -73.9812, "weight": 0.78 },
+      { "lat": 40.6948, "lon": -73.9798, "weight": 0.88 }
+    ]
+  },
+
+  "events": [
+    {
+      "id": "E001",
+      "type": "pothole",
+      "category": "surface",
+      "severity": 0.73,
+      "severity_level": "high",
+      "position": { "lat": 40.6878, "lon": -73.9898 },
+      "time": "2025-10-30T10:05:06Z",
+      "source": {
+        "model": "YOLOv8-RoadDefect",
+        "confidence": 0.89,
+        "trigger": "camera + LiDAR fusion"
+      },
+      "media": {
+        "frame_id": "000001",
+        "camera_img": "../frames/000001.jpg",
+        "lidar_img": "../lidar_slices/000001.png"
+      },
+      "local_series": {
+        "sampling_hz": 1,
+        "signals": [
+          { "dt": -5, "speed": 12.6, "acc_x": -0.006, "acc_y": 0.010, "gyro_z": 0.020 },
+          { "dt": -4, "speed": 13.1, "acc_x": -0.004, "acc_y": 0.009, "gyro_z": 0.018 },
+          { "dt": -3, "speed": 12.7, "acc_x": 0.008, "acc_y": -0.006, "gyro_z": 0.025 },
+          { "dt": -2, "speed": 11.6, "acc_x": 0.020, "acc_y": -0.014, "gyro_z": 0.031 },
+          { "dt": -1, "speed": 10.9, "acc_x": 0.028, "acc_y": -0.020, "gyro_z": 0.038 },
+          { "dt": 0,  "speed": 10.4, "acc_x": 0.040, "acc_y": -0.027, "gyro_z": 0.043 },
+          { "dt": 1,  "speed": 10.9, "acc_x": 0.022, "acc_y": -0.012, "gyro_z": 0.032 },
+          { "dt": 2,  "speed": 11.7, "acc_x": 0.011, "acc_y": -0.004, "gyro_z": 0.024 },
+          { "dt": 3,  "speed": 12.2, "acc_x": 0.005, "acc_y": 0.006, "gyro_z": 0.020 },
+          { "dt": 4,  "speed": 11.8, "acc_x": -0.003, "acc_y": 0.010, "gyro_z": 0.018 },
+          { "dt": 5,  "speed": 11.2, "acc_x": -0.006, "acc_y": 0.009, "gyro_z": 0.019 }
+        ]
+      },
+      "local_metrics": {
+        "avg_speed": 11.55,
+        "max_speed": 13.10,
+        "accel_peak": 0.040,
+        "gyro_peak": 0.043
+      }
+    },
+
+    {
+      "id": "E002",
+      "type": "crack",
+      "category": "surface",
+      "severity": 0.59,
+      "severity_level": "medium",
+      "position": { "lat": 40.6893, "lon": -73.9879 },
+      "time": "2025-10-30T10:05:10Z",
+      "source": {
+        "model": "YOLOv8-RoadDefect",
+        "confidence": 0.83,
+        "trigger": "camera + LiDAR fusion"
+      },
+      "media": {
+        "frame_id": "000002",
+        "camera_img": "../frames/000002.jpg",
+        "lidar_img": "../lidar_slices/000002.png"
+      },
+      "local_series": {
+        "sampling_hz": 1,
+        "signals": [
+          { "dt": -5, "speed": 9.8,  "acc_x": 0.004, "acc_y": -0.010, "gyro_z": 0.016 },
+          { "dt": -4, "speed": 10.3, "acc_x": 0.007, "acc_y": -0.011, "gyro_z": 0.018 },
+          { "dt": -3, "speed": 10.9, "acc_x": 0.010, "acc_y": -0.008, "gyro_z": 0.020 },
+          { "dt": -2, "speed": 11.2, "acc_x": 0.013, "acc_y": -0.006, "gyro_z": 0.023 },
+          { "dt": -1, "speed": 11.0, "acc_x": 0.016, "acc_y": -0.004, "gyro_z": 0.026 },
+          { "dt": 0,  "speed": 10.7, "acc_x": 0.018, "acc_y": -0.002, "gyro_z": 0.029 },
+          { "dt": 1,  "speed": 10.6, "acc_x": 0.012, "acc_y": 0.000,  "gyro_z": 0.024 },
+          { "dt": 2,  "speed": 10.9, "acc_x": 0.008, "acc_y": 0.004,  "gyro_z": 0.019 },
+          { "dt": 3,  "speed": 11.3, "acc_x": 0.006, "acc_y": 0.006,  "gyro_z": 0.018 },
+          { "dt": 4,  "speed": 11.4, "acc_x": 0.003, "acc_y": 0.007,  "gyro_z": 0.017 },
+          { "dt": 5,  "speed": 11.0, "acc_x": 0.002, "acc_y": 0.006,  "gyro_z": 0.016 }
+        ]
+      },
+      "local_metrics": {
+        "avg_speed": 10.92,
+        "max_speed": 11.40,
+        "accel_peak": 0.018,
+        "gyro_peak": 0.029
+      }
+    },
+
+    {
+      "id": "E003",
+      "type": "manhole",
+      "category": "surface",
+      "severity": 0.67,
+      "severity_level": "medium",
+      "position": { "lat": 40.6911, "lon": -73.9855 },
+      "time": "2025-10-30T10:05:15Z",
+      "source": {
+        "model": "LiDAR-SurfaceAlign",
+        "confidence": 0.86,
+        "trigger": "height diff > 5cm"
+      },
+      "media": {
+        "frame_id": "000003",
+        "camera_img": "../frames/000003.jpg",
+        "lidar_img": "../lidar_slices/000003.png"
+      },
+      "local_series": {
+        "sampling_hz": 1,
+        "signals": [
+          { "dt": -5, "speed": 14.7, "acc_x": -0.008, "acc_y": 0.010, "gyro_z": 0.020 },
+          { "dt": -4, "speed": 15.1, "acc_x": -0.006, "acc_y": 0.008, "gyro_z": 0.022 },
+          { "dt": -3, "speed": 14.6, "acc_x": 0.002,  "acc_y": -0.004, "gyro_z": 0.027 },
+          { "dt": -2, "speed": 13.8, "acc_x": 0.010,  "acc_y": -0.012, "gyro_z": 0.032 },
+          { "dt": -1, "speed": 13.2, "acc_x": 0.015,  "acc_y": -0.019, "gyro_z": 0.039 },
+          { "dt": 0,  "speed": 12.7, "acc_x": 0.021,  "acc_y": -0.026, "gyro_z": 0.046 },
+          { "dt": 1,  "speed": 13.3, "acc_x": 0.012,  "acc_y": -0.010, "gyro_z": 0.034 },
+          { "dt": 2,  "speed": 13.9, "acc_x": 0.006,  "acc_y": -0.002, "gyro_z": 0.026 },
+          { "dt": 3,  "speed": 14.4, "acc_x": 0.001,  "acc_y": 0.006,  "gyro_z": 0.021 },
+          { "dt": 4,  "speed": 13.9, "acc_x": -0.004, "acc_y": 0.010, "gyro_z": 0.020 },
+          { "dt": 5,  "speed": 13.5, "acc_x": -0.007, "acc_y": 0.009, "gyro_z": 0.019 }
+        ]
+      },
+      "local_metrics": {
+        "avg_speed": 13.92,
+        "max_speed": 15.10,
+        "accel_peak": 0.021,
+        "gyro_peak": 0.046
+      }
+    },
+
+    {
+      "id": "E004",
+      "type": "road_bump",
+      "category": "surface",
+      "severity": 0.61,
+      "severity_level": "medium",
+      "position": { "lat": 40.6929, "lon": -73.9831 },
+      "time": "2025-10-30T10:05:20Z",
+      "source": {
+        "model": "IMU-VibeAnalyzer",
+        "confidence": 0.88,
+        "trigger": "elevation pattern"
+      },
+      "media": {
+        "frame_id": "000004",
+        "camera_img": "../frames/000004.jpg",
+        "lidar_img": "../lidar_slices/000004.png"
+      },
+      "local_series": {
+        "sampling_hz": 1,
+        "signals": [
+          { "dt": -5, "speed": 11.8, "acc_x": -0.003, "acc_y": 0.009,  "gyro_z": 0.020 },
+          { "dt": -4, "speed": 12.2, "acc_x": -0.002, "acc_y": 0.008,  "gyro_z": 0.022 },
+          { "dt": -3, "speed": 11.9, "acc_x": 0.008,  "acc_y": -0.004, "gyro_z": 0.028 },
+          { "dt": -2, "speed": 11.1, "acc_x": 0.018,  "acc_y": -0.012, "gyro_z": 0.034 },
+          { "dt": -1, "speed": 10.6, "acc_x": 0.026,  "acc_y": -0.018, "gyro_z": 0.041 },
+          { "dt": 0,  "speed": 10.2, "acc_x": 0.034,  "acc_y": -0.024, "gyro_z": 0.048 },
+          { "dt": 1,  "speed": 10.8, "acc_x": 0.018,  "acc_y": -0.010, "gyro_z": 0.036 },
+          { "dt": 2,  "speed": 11.5, "acc_x": 0.010,  "acc_y": -0.003, "gyro_z": 0.028 },
+          { "dt": 3,  "speed": 11.9, "acc_x": 0.006,  "acc_y": 0.006,  "gyro_z": 0.023 },
+          { "dt": 4,  "speed": 11.6, "acc_x": -0.002, "acc_y": 0.010, "gyro_z": 0.021 },
+          { "dt": 5,  "speed": 11.1, "acc_x": -0.003, "acc_y": 0.009,  "gyro_z": 0.020 }
+        ]
+      },
+      "local_metrics": {
+        "avg_speed": 11.34,
+        "max_speed": 12.20,
+        "accel_peak": 0.034,
+        "gyro_peak": 0.048
+      }
+    },
+
+    {
+      "id": "E005",
+      "type": "sudden_braking",
+      "category": "dynamic",
+      "severity": 0.54,
+      "severity_level": "medium",
+      "position": { "lat": 40.6942, "lon": -73.9812 },
+      "time": "2025-10-30T10:05:25Z",
+      "source": {
+        "model": "IMU-BrakeDetector",
+        "confidence": 0.85,
+        "trigger": "IMU deceleration"
+      },
+      "media": {
+        "frame_id": "000005",
+        "camera_img": "../frames/000005.jpg",
+        "lidar_img": "../lidar_slices/000005.png"
+      },
+      "local_series": {
+        "sampling_hz": 1,
+        "signals": [
+          { "dt": -5, "speed": 16.2, "acc_x": 0.004,  "acc_y": 0.006, "gyro_z": 0.018 },
+          { "dt": -4, "speed": 15.6, "acc_x": -0.006, "acc_y": 0.004, "gyro_z": 0.020 },
+          { "dt": -3, "speed": 14.4, "acc_x": -0.014, "acc_y": 0.002, "gyro_z": 0.022 },
+          { "dt": -2, "speed": 13.0, "acc_x": -0.024, "acc_y": 0.000, "gyro_z": 0.025 },
+          { "dt": -1, "speed": 12.1, "acc_x": -0.031, "acc_y": -0.002, "gyro_z": 0.028 },
+          { "dt": 0,  "speed": 11.3, "acc_x": -0.036, "acc_y": -0.004, "gyro_z": 0.030 },
+          { "dt": 1,  "speed": 11.8, "acc_x": -0.018, "acc_y": -0.002, "gyro_z": 0.024 },
+          { "dt": 2,  "speed": 12.7, "acc_x": -0.009, "acc_y": 0.000, "gyro_z": 0.021 },
+          { "dt": 3,  "speed": 13.6, "acc_x": -0.004, "acc_y": 0.002, "gyro_z": 0.019 },
+          { "dt": 4,  "speed": 14.6, "acc_x": 0.001,  "acc_y": 0.004, "gyro_z": 0.018 },
+          { "dt": 5,  "speed": 15.3, "acc_x": 0.003,  "acc_y": 0.005, "gyro_z": 0.018 }
+        ]
+      },
+      "local_metrics": {
+        "avg_speed": 13.60,
+        "max_speed": 16.20,
+        "accel_peak": 0.036,
+        "gyro_peak": 0.030
+      }
+    },
+
+    {
+      "id": "E006",
+      "type": "gps_drift",
+      "category": "dynamic",
+      "severity": 0.88,
+      "severity_level": "high",
+      "position": { "lat": 40.6948, "lon": -73.9798 },
+      "time": "2025-10-30T10:05:30Z",
+      "source": {
+        "model": "GPS-RTK-Monitor",
+        "confidence": 0.93,
+        "trigger": "GPS offset vs IMU"
+      },
+      "media": {
+        "frame_id": "000006",
+        "camera_img": "../frames/000006.jpg",
+        "lidar_img": "../lidar_slices/000006.png"
+      },
+      "local_series": {
+        "sampling_hz": 1,
+        "signals": [
+          { "dt": -5, "speed": 10.8, "acc_x": 0.003, "acc_y": 0.006, "gyro_z": 0.018 },
+          { "dt": -4, "speed": 11.2, "acc_x": 0.002, "acc_y": 0.005, "gyro_z": 0.020 },
+          { "dt": -3, "speed": 11.0, "acc_x": 0.006, "acc_y": 0.004, "gyro_z": 0.023 },
+          { "dt": -2, "speed": 10.7, "acc_x": 0.010, "acc_y": 0.002, "gyro_z": 0.028 },
+          { "dt": -1, "speed": 10.5, "acc_x": 0.015, "acc_y": 0.000, "gyro_z": 0.034 },
+          { "dt": 0,  "speed": 10.3, "acc_x": 0.020, "acc_y": -0.002, "gyro_z": 0.040 },
+          { "dt": 1,  "speed": 10.6, "acc_x": 0.012, "acc_y": 0.001, "gyro_z": 0.030 },
+          { "dt": 2,  "speed": 10.9, "acc_x": 0.008, "acc_y": 0.003, "gyro_z": 0.025 },
+          { "dt": 3,  "speed": 11.1, "acc_x": 0.006, "acc_y": 0.004, "gyro_z": 0.022 },
+          { "dt": 4,  "speed": 10.9, "acc_x": 0.004, "acc_y": 0.005, "gyro_z": 0.020 },
+          { "dt": 5,  "speed": 10.7, "acc_x": 0.003, "acc_y": 0.006, "gyro_z": 0.019 }
+        ]
+      },
+      "local_metrics": {
+        "avg_speed": 10.79,
+        "max_speed": 11.20,
+        "accel_peak": 0.020,
+        "gyro_peak": 0.040
+      }
+    }
+  ],
+
+  "header_ref": "../../header.json",
+  "schema_version": "2.2",
+  "upload_origin": "demo_generated",
+  "last_update": "2025-11-05T22:25:00Z"
+}

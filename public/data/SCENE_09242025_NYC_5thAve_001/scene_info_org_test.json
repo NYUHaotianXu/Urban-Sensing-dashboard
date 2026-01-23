@@ -1,0 +1,316 @@
+{
+  "scene_id": "SCENE_09242025_NYC_5thAve_001",
+  "city": "New York",
+  "state": "NY",
+  "country": "USA",
+  "area": "Midtown & Downtown Manhattan",
+
+  "time_window": {
+    "start_time": "2025-11-10T15:12:00Z",
+    "end_time": "2025-11-10T15:13:00Z",
+    "duration_sec": 60.0
+  },
+
+  "geo_bounds": {
+    "lat_min": 40.7030,
+    "lat_max": 40.7570,
+    "lon_min": -74.0120,
+    "lon_max": -73.9750
+  },
+
+  "summary": {
+    "event_count": {
+      "pothole": 4,
+      "crack": 2,
+      "manhole": 3,
+      "lane_faded": 2,
+      "road_bump": 2,
+      "sudden_braking": 3,
+      "gps_drift": 2,
+      "vibration_spike": 2
+    },
+    "event_total": 20,
+    "avg_severity": 0.62,
+    "max_severity": 0.94,
+    "avg_speed": 9.5,
+    "max_speed": 15.2,
+    "overall_condition": "Moderate",
+    "severity_score": 0.61
+  },
+
+  "time_series": {
+    "sampling_hz": 1,
+    "signals": [
+      { "t": "2025-09-24T15:12:00Z", "speed": 7.9, "acc_x": 0.01, "acc_y": -0.02, "gyro_z": 0.03 },
+      { "t": "2025-09-24T15:12:01Z", "speed": 8.5, "acc_x": 0.02, "acc_y": -0.01, "gyro_z": 0.04 },
+      { "t": "2025-09-24T15:12:02Z", "speed": 9.2, "acc_x": 0.01, "acc_y": 0.00, "gyro_z": 0.05 },
+      { "t": "2025-09-24T15:12:03Z", "speed": 9.8, "acc_x": 0.03, "acc_y": 0.01, "gyro_z": 0.06 },
+      { "t": "2025-09-24T15:12:04Z", "speed": 10.5, "acc_x": 0.02, "acc_y": 0.00, "gyro_z": 0.05 },
+      { "t": "2025-09-24T15:12:05Z", "speed": 11.0, "acc_x": 0.01, "acc_y": -0.01, "gyro_z": 0.03 },
+      { "t": "2025-09-24T15:12:06Z", "speed": 11.5, "acc_x": 0.02, "acc_y": -0.02, "gyro_z": 0.02 },
+      { "t": "2025-09-24T15:12:07Z", "speed": 12.0, "acc_x": 0.01, "acc_y": -0.03, "gyro_z": 0.01 },
+      { "t": "2025-09-24T15:12:08Z", "speed": 13.1, "acc_x": 0.00, "acc_y": -0.01, "gyro_z": 0.02 },
+      { "t": "2025-09-24T15:12:09Z", "speed": 14.0, "acc_x": -0.01, "acc_y": -0.02, "gyro_z": 0.03 },
+      { "t": "2025-09-24T15:12:10Z", "speed": 15.2, "acc_x": -0.03, "acc_y": -0.01, "gyro_z": 0.04 },
+      { "t": "2025-09-24T15:12:11Z", "speed": 14.8, "acc_x": -0.02, "acc_y": 0.00, "gyro_z": 0.05 },
+      { "t": "2025-09-24T15:12:12Z", "speed": 14.0, "acc_x": -0.01, "acc_y": 0.01, "gyro_z": 0.03 },
+      { "t": "2025-09-24T15:12:13Z", "speed": 12.9, "acc_x": -0.02, "acc_y": 0.00, "gyro_z": 0.02 },
+      { "t": "2025-09-24T15:12:14Z", "speed": 11.6, "acc_x": -0.01, "acc_y": -0.01, "gyro_z": 0.01 }
+    ]
+  },
+
+  "heatmap": {
+    "kind": "points",
+    "metric": "severity",
+    "points": [
+      { "lat": 40.7075, "lon": -74.0098, "weight": 0.70 },
+      { "lat": 40.7091, "lon": -74.0102, "weight": 0.55 },
+      { "lat": 40.7110, "lon": -74.0089, "weight": 0.82 },
+      { "lat": 40.7133, "lon": -74.0075, "weight": 0.43 },
+      { "lat": 40.7152, "lon": -74.0060, "weight": 0.50 },
+      { "lat": 40.7171, "lon": -74.0042, "weight": 0.76 },
+      { "lat": 40.7193, "lon": -74.0029, "weight": 0.63 },
+      { "lat": 40.7218, "lon": -74.0011, "weight": 0.58 },
+      { "lat": 40.7240, "lon": -73.9992, "weight": 0.68 },
+      { "lat": 40.7262, "lon": -73.9981, "weight": 0.73 },
+      { "lat": 40.7291, "lon": -73.9960, "weight": 0.84 },
+      { "lat": 40.7325, "lon": -73.9937, "weight": 0.49 },
+      { "lat": 40.7368, "lon": -73.9915, "weight": 0.77 },
+      { "lat": 40.7401, "lon": -73.9898, "weight": 0.61 },
+      { "lat": 40.7435, "lon": -73.9881, "weight": 0.90 },
+      { "lat": 40.7462, "lon": -73.9867, "weight": 0.56 },
+      { "lat": 40.7483, "lon": -73.9854, "weight": 0.87 },
+      { "lat": 40.7504, "lon": -73.9839, "weight": 0.67 },
+      { "lat": 40.7532, "lon": -73.9818, "weight": 0.79 },
+      { "lat": 40.7555, "lon": -73.9802, "weight": 0.92 }
+    ]
+  },
+
+  "events": [
+    {
+      "id": "E001",
+      "type": "pothole",
+      "category": "surface",
+      "severity": 0.88,
+      "severity_level": "high",
+      "position": { "lat": 40.7075, "lon": -74.0098 },
+      "time": "2025-09-24T15:12:02Z",
+      "source": { "model": "YOLOv8-RoadDefect", "confidence": 0.92, "trigger": "camera + LiDAR fusion" },
+      "media": { "frame_id": "000001", "camera_img": "../frames/000001.jpg", "lidar_img": "../lidar_slices/000001.png" }
+    },
+    {
+      "id": "E002",
+      "type": "crack",
+      "category": "surface",
+      "severity": 0.46,
+      "severity_level": "medium",
+      "position": { "lat": 40.7091, "lon": -74.0102 },
+      "time": "2025-09-24T15:12:05Z",
+      "source": { "model": "YOLOv8-RoadDefect", "confidence": 0.84, "trigger": "camera + LiDAR fusion" },
+      "media": { "frame_id": "000002", "camera_img": "../frames/000002.jpg", "lidar_img": "../lidar_slices/000002.png" }
+    },
+    {
+      "id": "E003",
+      "type": "manhole",
+      "category": "surface",
+      "severity": 0.71,
+      "severity_level": "high",
+      "position": { "lat": 40.7110, "lon": -74.0089 },
+      "time": "2025-09-24T15:12:08Z",
+      "source": { "model": "LiDAR-SurfaceAlign", "confidence": 0.88, "trigger": "LiDAR elevation diff" },
+      "media": { "frame_id": "000003", "camera_img": "../frames/000003.jpg", "lidar_img": "../lidar_slices/000003.png" }
+    },
+    {
+      "id": "E004",
+      "type": "gps_drift",
+      "category": "dynamic",
+      "severity": 0.42,
+      "severity_level": "medium",
+      "position": { "lat": 40.7133, "lon": -74.0075 },
+      "time": "2025-09-24T15:12:10Z",
+      "source": { "model": "GPS-RTK-Monitor", "confidence": 0.87, "trigger": "RTK deviation > 5m" },
+      "media": { "frame_id": "000004", "camera_img": "../frames/000004.jpg", "lidar_img": "../lidar_slices/000004.png" }
+    },
+    {
+      "id": "E005",
+      "type": "vibration_spike",
+      "category": "dynamic",
+      "severity": 0.58,
+      "severity_level": "medium",
+      "position": { "lat": 40.7152, "lon": -74.0060 },
+      "time": "2025-09-24T15:12:12Z",
+      "source": { "model": "IMU-VibeAnalyzer", "confidence": 0.89, "trigger": "IMU z-axis spike" },
+      "media": { "frame_id": "000005", "camera_img": "../frames/000005.jpg", "lidar_img": "../lidar_slices/000005.png" }
+    },
+    {
+      "id": "E006",
+      "type": "road_bump",
+      "category": "surface",
+      "severity": 0.63,
+      "severity_level": "medium",
+      "position": { "lat": 40.7171, "lon": -74.0042 },
+      "time": "2025-09-24T15:12:14Z",
+      "source": { "model": "IMU-VibeAnalyzer", "confidence": 0.88, "trigger": "elevation pattern" },
+      "media": { "frame_id": "000006", "camera_img": "../frames/000006.jpg", "lidar_img": "../lidar_slices/000006.png" }
+    },
+    {
+      "id": "E007",
+      "type": "lane_faded",
+      "category": "surface",
+      "severity": 0.36,
+      "severity_level": "low",
+      "position": { "lat": 40.7193, "lon": -74.0029 },
+      "time": "2025-09-24T15:12:16Z",
+      "source": { "model": "SegNet-LaneFade", "confidence": 0.82, "trigger": "camera semantic detection" },
+      "media": { "frame_id": "000007", "camera_img": "../frames/000007.jpg", "lidar_img": "../lidar_slices/000007.png" }
+    },
+    {
+      "id": "E008",
+      "type": "sudden_braking",
+      "category": "dynamic",
+      "severity": 0.77,
+      "severity_level": "high",
+      "position": { "lat": 40.7218, "lon": -74.0011 },
+      "time": "2025-09-24T15:12:18Z",
+      "source": { "model": "IMU-BrakeDetector", "confidence": 0.91, "trigger": "IMU deceleration pattern" },
+      "media": { "frame_id": "000008", "camera_img": "../frames/000008.jpg", "lidar_img": "../lidar_slices/000008.png" }
+    },
+    {
+      "id": "E009",
+      "type": "pothole",
+      "category": "surface",
+      "severity": 0.81,
+      "severity_level": "high",
+      "position": { "lat": 40.7240, "lon": -73.9992 },
+      "time": "2025-09-24T15:12:20Z",
+      "source": { "model": "YOLOv8-RoadDefect", "confidence": 0.90, "trigger": "camera + LiDAR fusion" },
+      "media": { "frame_id": "000009", "camera_img": "../frames/000009.jpg", "lidar_img": "../lidar_slices/000009.png" }
+    },
+    {
+      "id": "E010",
+      "type": "manhole",
+      "category": "surface",
+      "severity": 0.66,
+      "severity_level": "medium",
+      "position": { "lat": 40.7262, "lon": -73.9981 },
+      "time": "2025-09-24T15:12:22Z",
+      "source": { "model": "LiDAR-SurfaceAlign", "confidence": 0.83, "trigger": "height diff > 5cm" },
+      "media": { "frame_id": "000010", "camera_img": "../frames/000010.jpg", "lidar_img": "../lidar_slices/000010.png" }
+    },
+    {
+      "id": "E011",
+      "type": "crack",
+      "category": "surface",
+      "severity": 0.44,
+      "severity_level": "medium",
+      "position": { "lat": 40.7291, "lon": -73.9960 },
+      "time": "2025-09-24T15:12:25Z",
+      "source": { "model": "YOLOv8-RoadDefect", "confidence": 0.85, "trigger": "camera + LiDAR fusion" },
+      "media": { "frame_id": "000011", "camera_img": "../frames/000011.jpg", "lidar_img": "../lidar_slices/000011.png" }
+    },
+    {
+      "id": "E012",
+      "type": "pothole",
+      "category": "surface",
+      "severity": 0.52,
+      "severity_level": "medium",
+      "position": { "lat": 40.7325, "lon": -73.9937 },
+      "time": "2025-09-24T15:12:27Z",
+      "source": { "model": "YOLOv8-RoadDefect", "confidence": 0.87, "trigger": "camera + LiDAR fusion" },
+      "media": { "frame_id": "000012", "camera_img": "../frames/000012.jpg", "lidar_img": "../lidar_slices/000012.png" }
+    },
+    {
+      "id": "E013",
+      "type": "vibration_spike",
+      "category": "dynamic",
+      "severity": 0.39,
+      "severity_level": "low",
+      "position": { "lat": 40.7368, "lon": -73.9915 },
+      "time": "2025-09-24T15:12:29Z",
+      "source": { "model": "IMU-VibeAnalyzer", "confidence": 0.80, "trigger": "z-axis RMS threshold" },
+      "media": { "frame_id": "000013", "camera_img": "../frames/000013.jpg", "lidar_img": "../lidar_slices/000013.png" }
+    },
+    {
+      "id": "E014",
+      "type": "road_bump",
+      "category": "surface",
+      "severity": 0.60,
+      "severity_level": "medium",
+      "position": { "lat": 40.7401, "lon": -73.9898 },
+      "time": "2025-09-24T15:12:31Z",
+      "source": { "model": "IMU-VibeAnalyzer", "confidence": 0.89, "trigger": "elevation pattern" },
+      "media": { "frame_id": "000014", "camera_img": "../frames/000014.jpg", "lidar_img": "../lidar_slices/000014.png" }
+    },
+    {
+      "id": "E015",
+      "type": "lane_faded",
+      "category": "surface",
+      "severity": 0.33,
+      "severity_level": "low",
+      "position": { "lat": 40.7435, "lon": -73.9881 },
+      "time": "2025-09-24T15:12:33Z",
+      "source": { "model": "SegNet-LaneFade", "confidence": 0.78, "trigger": "semantic fade detection" },
+      "media": { "frame_id": "000015", "camera_img": "../frames/000015.jpg", "lidar_img": "../lidar_slices/000015.png" }
+    },
+    {
+      "id": "E016",
+      "type": "manhole",
+      "category": "surface",
+      "severity": 0.74,
+      "severity_level": "high",
+      "position": { "lat": 40.7462, "lon": -73.9867 },
+      "time": "2025-09-24T15:12:36Z",
+      "source": { "model": "LiDAR-SurfaceAlign", "confidence": 0.88, "trigger": "surface height variance" },
+      "media": { "frame_id": "000016", "camera_img": "../frames/000016.jpg", "lidar_img": "../lidar_slices/000016.png" }
+    },
+    {
+      "id": "E017",
+      "type": "gps_drift",
+      "category": "dynamic",
+      "severity": 0.53,
+      "severity_level": "medium",
+      "position": { "lat": 40.7483, "lon": -73.9854 },
+      "time": "2025-09-24T15:12:38Z",
+      "source": { "model": "GPS-RTK-Monitor", "confidence": 0.86, "trigger": "GPS offset vs IMU" },
+      "media": { "frame_id": "000017", "camera_img": "../frames/000017.jpg", "lidar_img": "../lidar_slices/000017.png" }
+    },
+    {
+      "id": "E018",
+      "type": "sudden_braking",
+      "category": "dynamic",
+      "severity": 0.82,
+      "severity_level": "high",
+      "position": { "lat": 40.7504, "lon": -73.9839 },
+      "time": "2025-09-24T15:12:40Z",
+      "source": { "model": "IMU-BrakeDetector", "confidence": 0.93, "trigger": "IMU deceleration" },
+      "media": { "frame_id": "000018", "camera_img": "../frames/000018.jpg", "lidar_img": "../lidar_slices/000018.png" }
+    },
+    {
+      "id": "E019",
+      "type": "pothole",
+      "category": "surface",
+      "severity": 0.69,
+      "severity_level": "medium",
+      "position": { "lat": 40.7532, "lon": -73.9818 },
+      "time": "2025-09-24T15:12:43Z",
+      "source": { "model": "YOLOv8-RoadDefect", "confidence": 0.88, "trigger": "camera + LiDAR fusion" },
+      "media": { "frame_id": "000019", "camera_img": "../frames/000019.jpg", "lidar_img": "../lidar_slices/000019.png" }
+    },
+    {
+      "id": "E020",
+      "type": "vibration_spike",
+      "category": "dynamic",
+      "severity": 0.94,
+      "severity_level": "high",
+      "position": { "lat": 40.7555, "lon": -73.9802 },
+      "time": "2025-09-24T15:12:46Z",
+      "source": { "model": "IMU-VibeAnalyzer", "confidence": 0.95, "trigger": "high RMS vibration" },
+      "media": { "frame_id": "000020", "camera_img": "../frames/000020.jpg", "lidar_img": "../lidar_slices/000020.png" }
+    }
+  ],
+
+  "header_ref": "../../header.json",
+  "schema_version": "2.2",
+  "upload_origin": "demo_generated",
+  "last_update": "2025-11-05T22:00:00Z"
+}
